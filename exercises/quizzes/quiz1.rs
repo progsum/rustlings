@@ -14,8 +14,15 @@
 
 fn main() {
     // You can optionally experiment here.
+    // @progsum : but the fn needs to be outside main for tests to pass!
 }
-
+    fn calculate_price_of_apples(quantity: i32) -> i32 {
+        if quantity > 40 {
+            return quantity * 1;
+        } else {
+            return quantity * 2;
+        }
+    }
 // Don't change the tests!
 #[cfg(test)]
 mod tests {
