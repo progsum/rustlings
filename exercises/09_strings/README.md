@@ -7,3 +7,10 @@ to identify and create them, as well as use them.
 ## Further information
 
 - [Strings](https://doc.rust-lang.org/book/ch08-02-strings.html)
+
+    let mut s1 = String::from("foo");
+    let s2 = "bar";
+    s1.push_str(s2);
+    println!("s2 is {s2}");
+
+    //still not clear... recheck!

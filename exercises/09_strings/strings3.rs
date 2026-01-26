@@ -1,13 +1,22 @@
 fn trim_me(input: &str) -> &str {
     // TODO: Remove whitespace from both ends of a string.
+    input.trim()    //trim returns new &str, without modifying original string 
 }
 
 fn compose_me(input: &str) -> String {
     // TODO: Add " world!" to the string! There are multiple ways to do this.
+    format!("{input} world!");
+    //another way: 
+    // let mut s = String::from(input);
+    // s.push_str(" world!");
+    // s;
+    //best way?
+    String::from(input) + " world!"
 }
 
 fn replace_me(input: &str) -> String {
     // TODO: Replace "cars" in the string with "balloons".
+    input.replace("cars","balloons")    //rteurns new String, orig not modified
 }
 
 fn main() {
